@@ -9,7 +9,8 @@ on:
 jobs:
   unit-tests:
     name: unit tests (python ${{ matrix.python }})
-    runs-on: ubuntu-latest
+    # ubuntu-latest (26.04) no longer ships Python 3.8 for setup-python.
+    runs-on: ${{ matrix.python == '3.8' && 'ubuntu-22.04' || 'ubuntu-latest' }}
     strategy:
       fail-fast: false
       matrix:
