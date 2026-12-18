@@ -5,7 +5,7 @@ All notable changes to this project are documented here.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/).
 
-## [0.5.0] - unreleased
+## [0.5.0] - 2026-12-18
 
 The release that makes the C++ side work. Every reported C++ problem traced back
 to the same handful of defects, and none of them could have been caught by the
